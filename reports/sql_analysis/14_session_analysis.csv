@@ -1,0 +1,2 @@
+total_sessions,avg_session_duration_seconds,median_session_duration_seconds,p90_session_duration_seconds,avg_events_per_session,purchase_events,session_revenue_usd
+360129,203.33,14.0,611.0,11.93,5692.0,362165.0

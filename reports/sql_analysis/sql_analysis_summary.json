@@ -1,0 +1,114 @@
+{
+  "project": "Google GA4 E-Commerce Analytics",
+  "analysis_date": "2026-12-05T18:02:35.172061+00:00",
+  "warehouse": "/Users/kayzin/data_analysis/project6/database/ga4_analytics.duckdb",
+  "source_rows": 4295584,
+  "sql_analysis_count": 14,
+  "outputs": [
+    {
+      "analysis": "01_executive_kpis",
+      "rows": 92,
+      "columns": 6,
+      "output_file": "01_executive_kpis.csv",
+      "status": "PASS"
+    },
+    {
+      "analysis": "02_event_distribution",
+      "rows": 17,
+      "columns": 5,
+      "output_file": "02_event_distribution.csv",
+      "status": "PASS"
+    },
+    {
+      "analysis": "03_conversion_funnel",
+      "rows": 5,
+      "columns": 6,
+      "output_file": "03_conversion_funnel.csv",
+      "status": "PASS"
+    },
+    {
+      "analysis": "04_acquisition_analysis",
+      "rows": 13,
+      "columns": 9,
+      "output_file": "04_acquisition_analysis.csv",
+      "status": "PASS"
+    },
+    {
+      "analysis": "05_product_performance",
+      "rows": 1394,
+      "columns": 10,
+      "output_file": "05_product_performance.csv",
+      "status": "PASS"
+    },
+    {
+      "analysis": "06_cohort_retention",
+      "rows": 92,
+      "columns": 8,
+      "output_file": "06_cohort_retention.csv",
+      "status": "PASS"
+    },
+    {
+      "analysis": "07_device_performance",
+      "rows": 3,
+      "columns": 7,
+      "output_file": "07_device_performance.csv",
+      "status": "PASS"
+    },
+    {
+      "analysis": "08_geographic_analysis",
+      "rows": 109,
+      "columns": 5,
+      "output_file": "08_geographic_analysis.csv",
+      "status": "PASS"
+    },
+    {
+      "analysis": "09_transaction_analysis",
+      "rows": 1,
+      "columns": 8,
+      "output_file": "09_transaction_analysis.csv",
+      "status": "PASS"
+    },
+    {
+      "analysis": "10_weekday_performance",
+      "rows": 7,
+      "columns": 7,
+      "output_file": "10_weekday_performance.csv",
+      "status": "PASS"
+    },
+    {
+      "analysis": "11_landing_page_analysis",
+      "rows": 1204,
+      "columns": 3,
+      "output_file": "11_landing_page_analysis.csv",
+      "status": "PASS"
+    },
+    {
+      "analysis": "12_customer_segmentation",
+      "rows": 9,
+      "columns": 6,
+      "output_file": "12_customer_segmentation.csv",
+      "status": "PASS"
+    },
+    {
+      "analysis": "13_hourly_behavior",
+      "rows": 24,
+      "columns": 5,
+      "output_file": "13_hourly_behavior.csv",
+      "status": "PASS"
+    },
+    {
+      "analysis": "14_session_analysis",
+      "rows": 1,
+      "columns": 7,
+      "output_file": "14_session_analysis.csv",
+      "status": "PASS"
+    }
+  ],
+  "validation": {
+    "daily_kpi_92_dates": "PASS",
+    "daily_event_reconciliation": "PASS",
+    "event_distribution_reconciliation": "PASS",
+    "conversion_funnel_structure": "PASS",
+    "all_queries_executed": "PASS"
+  }
+}

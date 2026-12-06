@@ -1,0 +1,9 @@
+{
+  "transaction_count": 4474,
+  "total_revenue_usd": 310461.0,
+  "mean_transaction_value_usd": 69.39226642825213,
+  "median_transaction_value_usd": 48.0,
+  "p90_transaction_value_usd": 140.0,
+  "minimum_transaction_value_usd": 1.0,
+  "maximum_transaction_value_usd": 1530.0
+}

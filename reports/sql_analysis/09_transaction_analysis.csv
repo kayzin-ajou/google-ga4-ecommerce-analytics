@@ -1,0 +1,2 @@
+total_transactions,purchasing_users,total_revenue_usd,average_order_value_usd,median_transaction_value_usd,p90_transaction_value_usd,minimum_transaction_usd,maximum_transaction_usd
+4474,3723,310461.0,69.39,48.0,140.0,1.0,1530.0

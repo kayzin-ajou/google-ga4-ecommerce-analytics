@@ -1,0 +1,8 @@
+google_ga4_analytics:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "/Users/kayzin/data_analysis/project6/database/ga4_analytics.duckdb"
+      schema: main
+      threads: 4

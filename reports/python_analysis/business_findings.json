@@ -1,0 +1,88 @@
+{
+  "period": "2020-11-01 to 2021-01-31",
+  "total_events": 4295584,
+  "daily_observations": 92,
+  "funnel": {
+    "sessions_with_start": 354857,
+    "ordered_purchases": 2721,
+    "conversion_rate_pct": 0.77,
+    "conversion_95pct_wilson_ci": [
+      0.74,
+      0.8
+    ]
+  },
+  "top_event": {
+    "event_name": "page_view",
+    "event_count": 1350428,
+    "unique_users": 269792
+  },
+  "top_product_by_revenue": {
+    "item_id": "9195292",
+    "item_name": "Google Canteen Bottle Black",
+    "item_brand": "Google",
+    "item_category": "Water Bottles/",
+    "view_events": 0.0,
+    "cart_events": 52.0,
+    "purchased_quantity": 268.0,
+    "revenue_usd": 5303.0,
+    "cart_to_view_event_ratio_pct": NaN,
+    "purchased_units_per_view_event_pct": NaN
+  },
+  "top_acquisition_group_by_revenue": {
+    "source": "google",
+    "medium": "organic",
+    "campaign": "(organic)",
+    "users": 93041,
+    "purchasing_users": 1223.0,
+    "transactions": 1475.0,
+    "revenue_usd": 98322.0,
+    "purchaser_rate_pct": 1.31
+  },
+  "highest_device_conversion_with_minimum_30_sessions": {
+    "device_category": "mobile",
+    "sessions": 143185,
+    "purchasing_sessions": 1995.0,
+    "conversion_rate_pct": 1.39
+  },
+  "revenue_summary": {
+    "transaction_count": 4474,
+    "total_revenue_usd": 310461.0,
+    "mean_transaction_value_usd": 69.39226642825213,
+    "median_transaction_value_usd": 48.0,
+    "p90_transaction_value_usd": 140.0,
+    "minimum_transaction_value_usd": 1.0,
+    "maximum_transaction_value_usd": 1530.0
+  },
+  "statistical_tests": [
+    {
+      "test": "Device vs Purchase Conversion",
+      "method": "Chi-square test of independence",
+      "statistic": 3.98828146146854,
+      "p_value": 0.13613057674638984,
+      "degrees_of_freedom": 2,
+      "effect_size_cramers_v": 0.0033278508410088366,
+      "interpretation": "No statistically significant association",
+      "significance_level": 0.05
+    },
+    {
+      "test": "Daily Sessions vs transactions",
+      "method": "Spearman rank correlation",
+      "statistic": 0.620324164132401,
+      "p_value": 4.260021421553483e-11,
+      "degrees_of_freedom": null,
+      "effect_size_cramers_v": null,
+      "interpretation": "Statistically significant correlation",
+      "significance_level": 0.05
+    },
+    {
+      "test": "Daily Sessions vs revenue_usd",
+      "method": "Spearman rank correlation",
+      "statistic": 0.5850444459044157,
+      "p_value": 9.114026153582775e-10,
+      "degrees_of_freedom": null,
+      "effect_size_cramers_v": null,
+      "interpretation": "Statistically significant correlation",
+      "significance_level": 0.05
+    }
+  ]
+}

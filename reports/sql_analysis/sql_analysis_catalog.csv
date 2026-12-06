@@ -1,0 +1,15 @@
+analysis,rows,columns,output_file,status
+01_executive_kpis,92,6,01_executive_kpis.csv,PASS
+02_event_distribution,17,5,02_event_distribution.csv,PASS
+03_conversion_funnel,5,6,03_conversion_funnel.csv,PASS
+04_acquisition_analysis,13,9,04_acquisition_analysis.csv,PASS
+05_product_performance,1394,10,05_product_performance.csv,PASS
+06_cohort_retention,92,8,06_cohort_retention.csv,PASS
+07_device_performance,3,7,07_device_performance.csv,PASS
+08_geographic_analysis,109,5,08_geographic_analysis.csv,PASS
+09_transaction_analysis,1,8,09_transaction_analysis.csv,PASS
+10_weekday_performance,7,7,10_weekday_performance.csv,PASS
+11_landing_page_analysis,1204,3,11_landing_page_analysis.csv,PASS
+12_customer_segmentation,9,6,12_customer_segmentation.csv,PASS
+13_hourly_behavior,24,5,13_hourly_behavior.csv,PASS
+14_session_analysis,1,7,14_session_analysis.csv,PASS

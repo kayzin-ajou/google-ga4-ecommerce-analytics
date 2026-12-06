@@ -1,0 +1,14 @@
+source,medium,campaign,users,purchasing_users,transactions,purchase_revenue_usd,purchaser_rate_pct,revenue_per_user_usd
+google,organic,(organic),93041,1223.0,1475.0,98322.0,1.31,1.06
+(direct),(none),(direct),64109,849.0,1023.0,72119.0,1.32,1.12
+<Other>,<Other>,<Other>,47100,583.0,681.0,46664.0,1.24,0.99
+<Other>,referral,(referral),25255,344.0,397.0,26966.0,1.36,1.07
+shop.googlemerchandisestore.com,referral,(referral),14763,269.0,325.0,23055.0,1.82,1.56
+(data deleted),(data deleted),(data deleted),2782,156.0,217.0,17009.0,5.61,6.11
+google,cpc,<Other>,14282,182.0,207.0,15633.0,1.27,1.09
+<Other>,organic,(organic),8701,111.0,141.0,10048.0,1.28,1.15
+(data deleted),(data deleted),<Other>,66,4.0,5.0,536.0,6.06,8.12
+<Other>,(data deleted),(data deleted),52,2.0,3.0,109.0,3.85,2.1
+(data deleted),referral,(referral),1,0.0,0.0,0.0,0.0,0.0
+<Other>,referral,<Other>,1,0.0,0.0,0.0,0.0,0.0
+google,<Other>,<Other>,1,0.0,0.0,0.0,0.0,0.0

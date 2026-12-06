@@ -1,0 +1,2 @@
+issue,count,severity,recommended_treatment
+negative_item_quantity,1,REVIEW,Investigate negative quantities without automatically changing them.

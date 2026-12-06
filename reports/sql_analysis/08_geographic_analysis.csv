@@ -1,0 +1,110 @@
+country,users,sessions,transactions,revenue_usd
+United States,118493,158155,1951,160573.0
+India,25367,33769,408,34986.0
+Canada,20268,26824,364,32799.0
+United Kingdom,8527,11327,138,11458.0
+Spain,5044,6667,108,7681.0
+France,5381,7162,98,6650.0
+China,4620,6258,79,6623.0
+Japan,3547,4732,70,5752.0
+Turkey,2733,3646,57,5345.0
+Germany,4866,6393,72,5288.0
+Italy,3750,4998,51,4967.0
+Australia,2453,3341,45,4378.0
+Taiwan,4568,6057,70,4238.0
+Brazil,2696,3596,49,4177.0
+Netherlands,3042,4073,57,3991.0
+Singapore,3597,4741,54,3824.0
+South Korea,3424,4523,41,3543.0
+Mexico,2264,3031,47,3211.0
+Malaysia,1430,1872,30,3121.0
+Poland,2368,3142,41,2989.0
+Thailand,1191,1586,27,2562.0
+Ireland,1584,2147,30,2483.0
+Russia,1758,2336,35,2378.0
+Colombia,1285,1701,41,2130.0
+Indonesia,2408,3244,27,2124.0
+Hong Kong,1652,2208,33,1995.0
+Greece,975,1337,27,1725.0
+Philippines,1333,1745,23,1643.0
+Vietnam,1128,1537,22,1604.0
+(not set),2168,2882,29,1565.0
+Pakistan,1206,1578,18,1417.0
+Peru,1195,1676,24,1377.0
+Portugal,1165,1555,17,1371.0
+Sweden,1490,1966,21,1256.0
+Israel,1262,1683,19,1219.0
+Ukraine,990,1323,12,1094.0
+Finland,468,582,10,1092.0
+Switzerland,1428,1918,19,1038.0
+Malta,57,70,4,910.0
+Austria,687,964,17,836.0
+Denmark,748,1002,14,727.0
+Czechia,700,944,18,707.0
+United Arab Emirates,844,1145,12,692.0
+Nigeria,384,512,7,627.0
+Saudi Arabia,575,771,7,618.0
+Argentina,710,899,10,550.0
+Slovenia,224,283,10,543.0
+Morocco,370,526,6,517.0
+Chile,466,654,10,512.0
+Belgium,1116,1499,11,498.0
+Egypt,549,750,9,493.0
+Romania,723,917,6,436.0
+Dominican Republic,154,215,5,428.0
+Sri Lanka,475,618,8,400.0
+Slovakia,362,454,7,399.0
+Iraq,172,241,4,385.0
+Kuwait,155,208,5,383.0
+Bulgaria,311,399,5,361.0
+Bangladesh,540,729,8,352.0
+Puerto Rico,175,252,5,329.0
+New Zealand,371,458,6,299.0
+North Macedonia,113,162,3,293.0
+Costa Rica,140,167,4,281.0
+Hungary,381,535,4,277.0
+Ecuador,245,308,3,252.0
+Uruguay,104,175,7,249.0
+Kazakhstan,156,205,2,221.0
+Bahrain,53,73,1,206.0
+Lebanon,111,139,2,198.0
+Tunisia,143,183,4,193.0
+El Salvador,81,146,3,165.0
+Palestine,112,147,2,164.0
+Serbia,216,287,4,161.0
+Guatemala,93,139,3,152.0
+Georgia,124,158,7,143.0
+Macao,55,88,2,140.0
+Mongolia,66,100,2,134.0
+Kenya,168,224,3,120.0
+Algeria,164,220,3,105.0
+Cyprus,95,123,2,104.0
+Bolivia,69,91,2,92.0
+Armenia,60,88,1,85.0
+Lithuania,245,345,3,83.0
+Belarus,121,155,1,80.0
+South Africa,467,616,3,77.0
+Norway,416,558,2,61.0
+Latvia,123,153,2,58.0
+Croatia,326,448,2,50.0
+Bosnia & Herzegovina,60,81,1,49.0
+Cambodia,107,147,1,45.0
+Panama,62,97,1,44.0
+Jordan,156,206,2,42.0
+Albania,71,99,1,31.0
+Qatar,101,147,1,30.0
+Paraguay,51,72,1,30.0
+Bahamas,54,81,1,24.0
+Kosovo,53,71,1,20.0
+Honduras,51,69,1,14.0
+Luxembourg,56,75,1,12.0
+Venezuela,92,144,1,11.0
+Nepal,113,150,0,0.0
+Azerbaijan,120,144,0,0.0
+Oman,66,83,0,0.0
+Myanmar (Burma),107,130,0,0.0
+Iceland,83,104,1,0.0
+Jamaica,89,111,0,0.0
+Ghana,65,74,0,0.0
+Trinidad & Tobago,55,71,0,0.0
+Estonia,103,119,0,0.0

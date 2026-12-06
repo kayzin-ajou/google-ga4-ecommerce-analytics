@@ -1,0 +1,4 @@
+test,method,statistic,p_value,degrees_of_freedom,effect_size_cramers_v,interpretation,significance_level
+Device vs Purchase Conversion,Chi-square test of independence,3.98828146146854,0.13613057674638984,2.0,0.0033278508410088366,No statistically significant association,0.05
+Daily Sessions vs transactions,Spearman rank correlation,0.620324164132401,4.260021421553483e-11,,,Statistically significant correlation,0.05
+Daily Sessions vs revenue_usd,Spearman rank correlation,0.5850444459044157,9.114026153582775e-10,,,Statistically significant correlation,0.05

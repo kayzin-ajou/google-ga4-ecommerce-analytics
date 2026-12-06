@@ -1,0 +1,29 @@
+{
+  "project": "Google GA4 E-Commerce Analytics",
+  "warehouse": "/Users/kayzin/data_analysis/project6/database/ga4_analytics.duckdb",
+  "source": "Google BigQuery Public Dataset",
+  "source_rows": 4295584,
+  "source_files": 92,
+  "dbt_version": [
+    "Core:",
+    "  - installed: 1.12.8",
+    "  - latest:    1.12.8 - Up to date!",
+    ""
+  ],
+  "models": {
+    "raw.cleaned_ga4_events": 4295584,
+    "staging.stg_events": 4295584,
+    "staging.stg_event_params": 46095652,
+    "staging.stg_items": 3982732,
+    "analytics.fact_events": 4295584,
+    "analytics.fact_sessions": 360129,
+    "analytics.fact_transactions": 4474,
+    "analytics.fact_order_items": 16003,
+    "analytics.dim_users": 270154,
+    "analytics.dim_products": 1394,
+    "analytics.dim_date": 92,
+    "analytics.dim_traffic_source": 15
+  },
+  "validation": "PASS",
+  "built_at": "2026-12-05T17:59:13.854874+00:00"
+}

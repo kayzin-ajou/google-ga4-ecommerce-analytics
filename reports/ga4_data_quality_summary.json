@@ -1,0 +1,35 @@
+{
+  "project": "Google GA4 E-Commerce Analytics",
+  "source": "Google BigQuery Public Dataset",
+  "analysis_period": "2020-11-01 to 2021-01-31",
+  "cleaning_date": "2026-12-05T17:50:00.828743+00:00",
+  "raw_files": 92,
+  "cleaned_files": 92,
+  "raw_rows": 4295584,
+  "cleaned_rows": 4295584,
+  "row_difference": 0,
+  "total_items": 3982732,
+  "purchase_events": 5692,
+  "refund_events": 0,
+  "quality_issues": {
+    "critical": 0,
+    "warning": 0,
+    "review": 1,
+    "info": 0
+  },
+  "metrics": {
+    "total_rows": 4295584,
+    "total_items": 3982732,
+    "purchase_events": 5692,
+    "negative_item_quantity": 1
+  },
+  "validation": {
+    "raw_checksum": "PASS",
+    "file_count": "PASS",
+    "row_preservation": "PASS",
+    "cleaned_schema": "PASS",
+    "parquet_readability": "PASS"
+  },
+  "data_quality_status": "PASS_WITH_WARNINGS",
+  "cleaned_directory": "/Users/kayzin/data_analysis/project6/data/staging/ga4_events_clean"
+}

@@ -1,0 +1,110 @@
+country,sessions,users,purchasing_sessions,conversion_rate_pct
+United States,158155,118493,2117.0,1.34
+India,33769,25367,449.0,1.33
+Canada,26824,20268,390.0,1.45
+United Kingdom,11327,8527,151.0,1.33
+France,7162,5381,102.0,1.42
+Spain,6667,5044,99.0,1.48
+Germany,6393,4866,81.0,1.27
+China,6258,4620,80.0,1.28
+Taiwan,6057,4568,80.0,1.32
+Italy,4998,3750,55.0,1.1
+Singapore,4741,3597,55.0,1.16
+Japan,4732,3547,76.0,1.61
+South Korea,4523,3424,52.0,1.15
+Netherlands,4073,3042,61.0,1.5
+Turkey,3646,2733,54.0,1.48
+Brazil,3596,2696,55.0,1.53
+Australia,3341,2453,46.0,1.38
+Indonesia,3244,2408,26.0,0.8
+Poland,3142,2368,50.0,1.59
+Mexico,3031,2264,42.0,1.39
+(not set),2882,2168,34.0,1.18
+Russia,2336,1758,40.0,1.71
+Hong Kong,2208,1652,33.0,1.49
+Ireland,2147,1584,32.0,1.49
+Sweden,1966,1490,23.0,1.17
+Switzerland,1918,1428,19.0,0.99
+Malaysia,1872,1430,31.0,1.66
+Philippines,1745,1333,24.0,1.38
+Colombia,1701,1285,31.0,1.82
+Israel,1683,1262,18.0,1.07
+Peru,1676,1195,24.0,1.43
+Thailand,1586,1191,27.0,1.7
+Pakistan,1578,1206,20.0,1.27
+Portugal,1555,1165,19.0,1.22
+Vietnam,1537,1128,22.0,1.43
+Belgium,1499,1116,16.0,1.07
+Greece,1337,975,21.0,1.57
+Ukraine,1323,990,11.0,0.83
+United Arab Emirates,1145,844,12.0,1.05
+Denmark,1002,748,14.0,1.4
+Austria,964,687,21.0,2.18
+Czechia,944,700,15.0,1.59
+Romania,917,723,6.0,0.65
+Argentina,899,710,10.0,1.11
+Saudi Arabia,771,575,9.0,1.17
+Egypt,750,549,9.0,1.2
+Bangladesh,729,540,8.0,1.1
+Chile,654,466,8.0,1.22
+Sri Lanka,618,475,9.0,1.46
+South Africa,616,467,4.0,0.65
+Finland,582,468,10.0,1.72
+Norway,558,416,2.0,0.36
+Hungary,535,381,4.0,0.75
+Morocco,526,370,5.0,0.95
+Nigeria,512,384,7.0,1.37
+New Zealand,458,371,5.0,1.09
+Slovakia,454,362,6.0,1.32
+Croatia,448,326,2.0,0.45
+Bulgaria,399,311,5.0,1.25
+Lithuania,345,245,2.0,0.58
+Ecuador,308,245,5.0,1.62
+Serbia,287,216,4.0,1.39
+Slovenia,283,224,9.0,3.18
+Puerto Rico,252,175,4.0,1.59
+Iraq,241,172,5.0,2.07
+Kenya,224,168,3.0,1.34
+Algeria,220,164,4.0,1.82
+Dominican Republic,215,154,5.0,2.33
+Kuwait,208,155,4.0,1.92
+Jordan,206,156,2.0,0.97
+Kazakhstan,205,156,2.0,0.98
+Tunisia,183,143,4.0,2.19
+Uruguay,175,104,6.0,3.43
+Costa Rica,167,140,4.0,2.4
+North Macedonia,162,113,3.0,1.85
+Georgia,158,124,5.0,3.16
+Belarus,155,121,1.0,0.65
+Latvia,153,123,2.0,1.31
+Nepal,150,113,0.0,0.0
+Qatar,147,101,1.0,0.68
+Palestine,147,112,2.0,1.36
+Cambodia,147,107,1.0,0.68
+El Salvador,146,81,3.0,2.05
+Venezuela,144,92,1.0,0.69
+Azerbaijan,144,120,0.0,0.0
+Guatemala,139,93,4.0,2.88
+Lebanon,139,111,2.0,1.44
+Myanmar (Burma),130,107,0.0,0.0
+Cyprus,123,95,2.0,1.63
+Estonia,119,103,0.0,0.0
+Jamaica,111,89,0.0,0.0
+Iceland,104,83,1.0,0.96
+Mongolia,100,66,2.0,2.0
+Albania,99,71,1.0,1.01
+Panama,97,62,1.0,1.03
+Bolivia,91,69,2.0,2.2
+Armenia,88,60,1.0,1.14
+Macao,88,55,2.0,2.27
+Oman,83,66,0.0,0.0
+Bosnia & Herzegovina,81,60,1.0,1.23
+Bahamas,81,54,1.0,1.23
+Luxembourg,75,56,1.0,1.33
+Ghana,74,65,0.0,0.0
+Bahrain,73,53,1.0,1.37
+Paraguay,72,51,1.0,1.39
+Trinidad & Tobago,71,55,0.0,0.0
+Kosovo,71,53,1.0,1.41
+Malta,70,57,4.0,5.71
+Honduras,69,51,1.0,1.45

@@ -1,0 +1,53 @@
+version: 2
+
+models:
+  - name: stg_events
+    columns:
+      - name: event_date
+        data_tests:
+          - not_null
+      - name: event_name
+        data_tests:
+          - not_null
+
+  - name: fact_sessions
+    columns:
+      - name: session_key
+        data_tests:
+          - not_null
+          - unique
+
+  - name: fact_transactions
+    columns:
+      - name: transaction_id
+        data_tests:
+          - not_null
+          - unique
+
+  - name: dim_users
+    columns:
+      - name: user_pseudo_id
+        data_tests:
+          - not_null
+          - unique
+
+  - name: dim_products
+    columns:
+      - name: item_id
+        data_tests:
+          - not_null
+          - unique
+
+  - name: dim_date
+    columns:
+      - name: date_day
+        data_tests:
+          - not_null
+          - unique
+
+  - name: dim_traffic_source
+    columns:
+      - name: traffic_source_key
+        data_tests:
+          - not_null
+          - unique

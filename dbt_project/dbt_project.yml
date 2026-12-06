@@ -1,0 +1,22 @@
+name: google_ga4_analytics
+version: '1.0.0'
+config-version: 2
+profile: google_ga4_analytics
+
+model-paths: ["models"]
+macro-paths: ["macros"]
+target-path: "target"
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  google_ga4_analytics:
+    staging:
+      +schema: staging
+      +materialized: view
+      stg_events:
+        +materialized: table
+    marts:
+      +schema: analytics
+      +materialized: table

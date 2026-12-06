@@ -1,0 +1,26 @@
+{
+  "project": "Google GA4 E-Commerce Analytics",
+  "analysis_date": "2026-12-05T18:06:45.284257+00:00",
+  "source_rows": 4295584,
+  "daily_records": 92,
+  "event_types": 17,
+  "cohort_records": 2343,
+  "product_records": 1394,
+  "acquisition_groups": 13,
+  "device_groups": 3,
+  "statistical_tests": 3,
+  "static_visualizations": 12,
+  "interactive_visualizations": 3,
+  "validation": {
+    "warehouse_connection": true,
+    "daily_observations_92": true,
+    "event_reconciliation": true,
+    "funnel_monotonic": true,
+    "cohort_day_zero": true,
+    "product_analysis": true,
+    "acquisition_analysis": true,
+    "device_analysis": true,
+    "visualization_files": true,
+    "interactive_html": true
+  }
+}

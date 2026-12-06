@@ -1,0 +1,6 @@
+stage_order,funnel_stage,sessions,conversion_from_previous_pct,conversion_from_start_pct,drop_off_sessions
+1,Session Start,354857,100.0,100.0,0
+2,Product View,75261,21.21,21.21,279596
+3,Add to Cart,14870,19.76,4.19,60391
+4,Begin Checkout,5205,35.0,1.47,9665
+5,Purchase,2721,52.28,0.77,2484
